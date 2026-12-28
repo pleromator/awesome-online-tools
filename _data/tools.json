@@ -5810,6 +5810,14 @@
     "featured": false
   },
   {
+    "name": "Nexus Watch",
+    "url": "https://nexus-watch.cloudroom.page/",
+    "description": "Free, ad-free live dashboard showing global news headlines, AI and tech feeds, crypto and EUR rates, and world clocks.",
+    "category": "Productivity Tools",
+    "pricing": "Free",
+    "featured": false
+  },
+  {
     "category": "Image Tools",
     "description": "Convert iPhone HEIC photos to JPG free in your browser, no upload, with batch support and original quality options.",
     "featured": false,
